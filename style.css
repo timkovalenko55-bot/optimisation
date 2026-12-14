@@ -138,3 +138,28 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+
+
+#share-button {
+    
+    text-align: center;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000000;
+    color: #325593;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.7s ease, transform 0.7s ease;
+}
+
+#share-button:hover,
+#share-button:focus-visible {
+    text-transform: uppercase;
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
