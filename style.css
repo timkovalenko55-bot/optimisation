@@ -173,3 +173,10 @@ footer {
     border-radius: 12px;
     object-fit: cover;
 }
+.page-title {
+    text-align: center;
+    font-size: clamp(28px, 5vw, 44px);
+    margin-bottom: 24px;
+    font-family: verdana, sans-serif;
+    
+}
