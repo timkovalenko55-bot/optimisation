@@ -145,7 +145,7 @@ footer {
     
     text-align: center;
     position: fixed;
-    bottom: 20px;
+    top: 20px;
     right: 20px;
     margin: 20px;
     z-index: 1000;
@@ -164,4 +164,12 @@ footer {
     text-transform: uppercase;
     background-color: #ffffff;
     transform: translateY(-2px);
+}
+
+.animal{
+    width: 220px;
+    height: 400px;
+    max-width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
 }
