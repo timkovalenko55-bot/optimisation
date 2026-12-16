@@ -27,7 +27,7 @@
 
         <nav>
             <ul>
-                <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Home' });"><a href="index.html">Головна</a></li>
+                <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Home' });"><a class="active" href="index.html" aria-current="page">Головна</a></li>
                 <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Films' });"><a href="films.html">Фільми</a></li>
                 <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Tests' });"><a href="tests.html">Тести</a></li>
                 <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Animals' });"><a href="animals.html">Тварини</a></li>
@@ -41,19 +41,38 @@
     
 
 
-    <main>
-        <section>
-            <p>Ласкаво просимо на сайт! Де ви можете знайти найкращі фільми до Нового року?</p>
+    <main class="home-main">
+        <section class="welcome">
+            <p class="eyebrow">Онлайн-розваги та знання</p>
+            <h2>Знайдіть щось цікаве для себе</h2>
+            <p>Тут можна обрати фільм на вечір, перевірити свої знання або познайомитися з рідкісними мешканцями планети.</p>
         </section>
 
+        <section class="home-cards" aria-label="Розділи сайту">
+            <article>
+                <span class="card-number">01</span>
+                <h3>Фільми</h3>
+                <p>Добірка пригодницьких, фантастичних і святкових стрічок.</p>
+            </article>
 
+            <article>
+                <span class="card-number">02</span>
+                <h3>Тести</h3>
+                <p>Короткі запитання для перевірки знань із математики, географії та літератури.</p>
+            </article>
 
+            <article>
+                <span class="card-number">03</span>
+                <h3>Тварини</h3>
+                <p>Розповіді про рідкісних і дивовижних мешканців дикої природи.</p>
+            </article>
+        </section>
     </main>
 
 
 
     <footer>
-        <p>&copy; 2024 Онлайн тести. Всі права захищені.</p>
+        <p>&copy; 2026 Світ цікавих відкриттів. Всі права захищені.</p>
     </footer>
     
     <script src="script.js"></script>
