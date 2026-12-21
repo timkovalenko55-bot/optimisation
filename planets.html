@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Планети</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Сайт наякому є щось</h1>
+
+        <nav>
+            <ul>
+                <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Home' });"><a class="active" href="index.html" aria-current="page">Головна</a></li>
+                <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Films' });"><a href="films.html">Фільми</a></li>
+                <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Tests' });"><a href="tests.html">Тести</a></li>
+                <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Animals' });"><a href="animals.html">Тварини</a></li>
+                <li onclick="gtag('event', 'click', { 'event_category': 'navigation', 'event_label': 'Planets' });"><a href="planets.html">Планети</a></li>
+            </ul>
+        </nav>
+
+        <button onclick="sharePage()" id="share-button" aria-label="поділитися">
+            поділитися
+        </button>
+    </header>
+
+    <h1 class="planets-title">Планети</h1>
+    
+
+    <main>
+
+        <table class="planets-table">
+            <tr>
+                <th>Планета</th>
+                <th>Зображення</th>
+                <th>діаметр</th>
+                <th>кількість супутників</th>
+                <th>Цікавий факт</th>
+            </tr>
+            <tr>
+                <td>Меркурій</td>
+                <td><img src="static/img/меркурій.jpg" alt="Меркурій" width="100" height="100"></td>
+                <td>4,879 км</td>
+                <td>0</td>
+                <td>Меркурій є найменшою планетою Сонячної системи.</td>
+            </tr>
+            <tr>
+                <td>Венера</td>
+                <td><img src="static/img/венера.jpg" alt="Венера" width="100" height="100"></td>
+                <td>12,104 км</td>
+                <td>0</td>
+                <td>Венера має найгарячішу поверхню серед планет Сонячної системи.</td>
+            </tr>
+            <tr>
+                <td>Земля</td>
+                <td><img src="static/img/земля.jpg" alt="Земля" width="100" height="100"></td>
+                <td>12,742 км</td>
+                <td>1</td>
+                <td>Земля є єдиною планетою, на якій відомо існування життя.</td>
+            </tr>
+            <tr>
+                <td>Марс</td>
+                <td><img src="static/img/марс.jpg" alt="Марс" width="100" height="100"></td>
+                <td>6,779 км</td>
+                <td>2</td>
+                <td>Марс відомий як "Червона планета" через свій червоний колір.</td>
+            </tr>
+            <tr>
+                <td>Юпітер</td>
+                <td><img src="static/img/юпітер.jpg" alt="Юпітер" width="100" height="100"></td>
+                <td>139,820 км</td>
+                <td>79</td>
+                <td>Юпітер є найбільшою планетою Сонячної системи.</td>
+            </tr>
+            <tr>
+                <td>Сатурн</td>
+                <td><img src="static/img/сатурн.jpg" alt="Сатурн" width="100" height="100"></td>
+                <td>116,460 км</td>
+                <td>82</td>
+                <td>Сатурн відомий своїми величезними кільцями.</td>
+            </tr>
+            <tr>
+                <td>Уран</td>
+                <td><img src="static/img/уран.jpg" alt="Уран" width="100" height="100"></td>
+                <td>50,724 км</td>
+                <td>27</td>
+                <td>Уран обертається на боці, що робить його унікальним серед планет.</td>
+            </tr>
+            <tr>
+                <td>Нептун</td>
+                <td><img src="static/img/нептун.jpg" alt="Нептун" width="100" height="100"></td>
+                <td>49,244 км</td>
+                <td>14</td>
+                <td>Нептун має найсильніші вітри серед планет Сонячної системи.</td>
+            </tr>
+        </table>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Світ цікавих відкриттів. Всі права захищені.</p>
+    </footer>
+
+        
+
+
+
+    </header>
+    
+</body>
+</html>
